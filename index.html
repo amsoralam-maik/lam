@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lily Bouquet Aesthetic</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      background: linear-gradient(180deg, #0f172a, #111827, #1e293b);
+      font-family: Arial, sans-serif;
+    }
+
+    .sparkles {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .sparkles span {
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      background: white;
+      border-radius: 50%;
+      opacity: 0.6;
+      animation: sparkle 5s linear infinite;
+    }
+
+    @keyframes sparkle {
+      0% {
+        transform: translateY(100vh) scale(0);
+        opacity: 0;
+      }
+      50% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-10vh) scale(1.5);
+        opacity: 0;
+      }
+    }
+
+    .bouquet {
+      position: relative;
+      width: 350px;
+      height: 600px;
+      animation: float 4s ease-in-out infinite;
+      z-index: 2;
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-15px);
+      }
+    }
+
+    .stem {
+      position: absolute;
+      width: 8px;
+      height: 260px;
+      background: linear-gradient(to bottom, #3b7d3b, #1f4d1f);
+      bottom: 90px;
+      border-radius: 10px;
+      transform-origin: bottom center;
+    }
+
+    .leaf {
+      position: absolute;
+      width: 70px;
+      height: 35px;
+      background: linear-gradient(90deg, #4ade80, #166534);
+      border-radius: 100% 0 100% 0;
+      opacity: 0.9;
+    }
+
+    .flower {
+      position: absolute;
+      width: 120px;
+      height: 120px;
+      transform-origin: center;
+      animation: sway 5s ease-in-out infinite;
+    }
+
+    @keyframes sway {
+      0%,100% {
+        transform: rotate(0deg);
+      }
+      50% {
+        transform: rotate(3deg);
+      }
+    }
+
+    .petal {
+      position: absolute;
+      width: 60px;
+      height: 90px;
+      background: radial-gradient(circle at top, #fff, #ffd6e7);
+      border-radius: 50% 50% 50% 50%;
+      box-shadow: 0 0 15px rgba(255,255,255,0.6);
+      transform-origin: bottom center;
+    }
+
+    .petal::after {
+      content: '';
+      position: absolute;
+      width: 4px;
+      height: 70px;
+      background: rgba(255, 105, 180, 0.3);
+      left: 50%;
+      top: 10px;
+      transform: translateX(-50%);
+      border-radius: 10px;
+    }
+
+    .center {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: gold;
+      border-radius: 50%;
+      top: 50px;
+      left: 50px;
+      box-shadow: 0 0 10px gold;
+    }
+
+    .wrap {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 220px;
+      height: 220px;
+      background: linear-gradient(135deg, rgba(255,255,255,0.15), rgba(255,255,255,0.05));
+      border: 2px solid rgba(255,255,255,0.2);
+      clip-path: polygon(50% 100%, 0 0, 100% 0);
+      backdrop-filter: blur(8px);
+      border-radius: 20px;
+    }
+
+    .ribbon {
+      position: absolute;
+      bottom: 80px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 90px;
+      height: 25px;
+      background: #ff69b4;
+      border-radius: 20px;
+      box-shadow: 0 0 10px rgba(255,105,180,0.8);
+    }
+
+    .ribbon::before,
+    .ribbon::after {
+      content: '';
+      position: absolute;
+      width: 40px;
+      height: 40px;
+      border: 10px solid #ff69b4;
+      border-radius: 50%;
+      top: -10px;
+    }
+
+    .ribbon::before {
+      left: -25px;
+    }
+
+    .ribbon::after {
+      right: -25px;
+    }
+
+    .message {
+      position: absolute;
+      bottom: 20px;
+      width: 100%;
+      text-align: center;
+      color: white;
+      font-size: 22px;
+      letter-spacing: 2px;
+      text-shadow: 0 0 10px rgba(255,255,255,0.7);
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+      from {
+        opacity: 0.7;
+      }
+      to {
+        opacity: 1;
+        text-shadow: 0 0 20px #fff;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="sparkles">
+    <span style="left:10%; animation-delay:0s"></span>
+    <span style="left:20%; animation-delay:1s"></span>
+    <span style="left:35%; animation-delay:2s"></span>
+    <span style="left:50%; animation-delay:3s"></span>
+    <span style="left:65%; animation-delay:1.5s"></span>
+    <span style="left:80%; animation-delay:2.5s"></span>
+    <span style="left:90%; animation-delay:0.5s"></span>
+  </div>
+
+  <div class="bouquet">
+
+    <!-- batang -->
+    <div class="stem" style="left:120px; transform: rotate(-8deg);"></div>
+    <div class="stem" style="left:150px;"></div>
+    <div class="stem" style="left:180px; transform: rotate(8deg);"></div>
+
+    <!-- daun -->
+    <div class="leaf" style="left:80px; bottom:200px; transform: rotate(-35deg);"></div>
+    <div class="leaf" style="left:170px; bottom:240px; transform: rotate(35deg);"></div>
+
+    <!-- bunga 1 -->
+    <div class="flower" style="top:90px; left:60px;">
+      <div class="petal" style="transform: rotate(0deg) translateY(-20px);"></div>
+      <div class="petal" style="transform: rotate(60deg) translateY(-20px);"></div>
+      <div class="petal" style="transform: rotate(120deg) translateY(-20px);"></div>
+      <div class="petal" style="transform: rotate(180deg) translateY(-20px);"></div>
+      <div class="petal" style="transform: rotate(240deg) translateY(-20px);"></div>
+      <div class="petal" style="transform: rotate(300deg) translateY(-20px);"></div>
+      <div class="center"></div>
+    </div>
+
+    <!-- bunga 2 -->
+    <div class="flower" style="top:40px; left:120px; transform: scale(1.1);">
+      <div class="petal" style="transform: rotate(0deg) translateY(-20px);"></div>
+      <div class="petal" style="transform: rotate(60deg) translateY(-20px);"></div>
+      <div class="petal" style="transform: rotate(120deg) translateY(-20px);"></div>
+      <div class="petal" style="transform: rotate(180deg) translateY(-20px);"></div>
+      <div class="petal" style="transform: rotate(240deg) translateY(-20px);"></div>
+      <div class="petal" style="transform: rotate(300deg) translateY(-20px);"></div>
+      <div class="center"></div>
+    </div>
+
+    <!-- bunga 3 -->
+    <div class="flower" style="top:100px; left:180px; transform: scale(0.95);">
+      <div class="petal" style="transform: rotate(0deg) translateY(-20px);"></div>
+      <div class="petal" style="transform: rotate(60deg) translateY(-20px);"></div>
+      <div class="petal" style="transform: rotate(120deg) translateY(-20px);"></div>
+      <div class="petal" style="transform: rotate(180deg) translateY(-20px);"></div>
+      <div class="petal" style="transform: rotate(240deg) translateY(-20px);"></div>
+      <div class="petal" style="transform: rotate(300deg) translateY(-20px);"></div>
+      <div class="center"></div>
+    </div>
+
+    <!-- pembungkus -->
+    <div class="wrap"></div>
+    <div class="ribbon"></div>
+
+    <div class="message">✨ Lily Bouquet ✨</div>
+
+  </div>
+
+  <script>
+    const flowers = document.querySelectorAll('.flower');
+
+    flowers.forEach((flower, index) => {
+      flower.style.animationDelay = `${index * 0.5}s`;
+    });
+  </script>
+
+</body>
+</html>
